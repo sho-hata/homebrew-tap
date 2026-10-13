@@ -1,7 +1,9 @@
 class Fcrit < Formula
   desc "Fork of crit with Go LSP code intelligence in diffs"
   homepage "https://github.com/sho-hata/crit"
-  version "0.1.7"
+  version "0.1.8"
+  # Bumped after v1.1.6 was published by mistake, so 0.x reads as newer.
+  version_scheme 1
   license "MIT"
 
   # Installs the same `crit` binary as homebrew-core's upstream formula.
@@ -9,23 +11,23 @@ class Fcrit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sho-hata/crit/releases/download/v0.1.7/crit-darwin-arm64"
-      sha256 "0cfc5ad07ab579ecf8c39f1b118f13e6983d734f9cc0a8bbe3f34592073186d9"
+      url "https://github.com/sho-hata/crit/releases/download/v0.1.8/crit-darwin-arm64"
+      sha256 "93983f0b058e3f88ef426cbcea484f96ffd06635c35fb957dc8529aa2296ccbe"
     end
     on_intel do
-      url "https://github.com/sho-hata/crit/releases/download/v0.1.7/crit-darwin-amd64"
-      sha256 "28595f06297ee2503d611ba5f2b0eb682e80101f1e5c6e76af05760a22e1a255"
+      url "https://github.com/sho-hata/crit/releases/download/v0.1.8/crit-darwin-amd64"
+      sha256 "a7b1352f2bc806521b2cba3705b3c29cfeefa9fed2b11faa40f90d982a610285"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sho-hata/crit/releases/download/v0.1.7/crit-linux-arm64"
-      sha256 "60e15d120d9db6190e61d49cecb06559c85913331757728b6d4dd14854a41634"
+      url "https://github.com/sho-hata/crit/releases/download/v0.1.8/crit-linux-arm64"
+      sha256 "0f31bbce967539a336ae6b265a40520051f030d298e821af5fc349eb339b3320"
     end
     on_intel do
-      url "https://github.com/sho-hata/crit/releases/download/v0.1.7/crit-linux-amd64"
-      sha256 "db06f1723db83d8f30fc0a1becf73f43fc5af777d69b5c56f3eeb6107dda6096"
+      url "https://github.com/sho-hata/crit/releases/download/v0.1.8/crit-linux-amd64"
+      sha256 "80ee04f2d32f684d13d2741e9187d45f6be3244c6f5c228b01bd54057d57236d"
     end
   end
 
@@ -36,7 +38,7 @@ class Fcrit < Formula
 
   test do
     output = shell_output("#{bin}/crit --version").strip
-    assert_match "0.1.7", output
+    assert_match "0.1.8", output
     # Guards against the upstream homebrew-core binary being picked up.
     assert_match "sho-hata/crit", output
   end
