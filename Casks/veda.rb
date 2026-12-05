@@ -1,6 +1,6 @@
 cask "veda" do
   version "1.0.1"
-  sha256 "ddbf0d4dbff28a7171035365dd88422ffd7c0dfab4a9d79190885bf642b69c81"
+  sha256 "bc9fe266b63dc597b01be78e35b99a45e7c74df47e6cf0ffb2d1315485dd3bf3"
 
   url "https://github.com/sho-hata/veda/releases/download/v#{version}/Veda.dmg"
   name "Veda"
