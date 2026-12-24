@@ -6,23 +6,23 @@ class Hitoiki < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.0/hitoiki_v1.0.0_darwin_arm64.zip"
-      sha256 "9fab9d0daeb26e74e1b6d627d4b06c16860a41d3e1b58c5982be96541907bcb4"
+      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.1/hitoiki_v1.0.1_darwin_arm64.zip"
+      sha256 "e9132e285ecc26c956030951f87d9fc81ef877fa4a29cd58a10db25bb445a1ed"
     end
     on_intel do
-      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.0/hitoiki_v1.0.0_darwin_amd64.zip"
-      sha256 "745e7e709cccce10c3a98c8fcabad4679ca4f6b7a83e794b18cf54dbb8b4c593"
+      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.1/hitoiki_v1.0.1_darwin_amd64.zip"
+      sha256 "38a416da2a580235829d9317f0314e4937759ba12c8e4a5b102cd0df8e63a416"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.0/hitoiki_v1.0.0_linux_arm64.tar.gz"
-      sha256 "a78371379edabdc7c29a0f9864fb01dba28446edff9aeee3f992db02b29631d2"
+      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.1/hitoiki_v1.0.1_linux_arm64.tar.gz"
+      sha256 "4fdee65c4cdf33394097c8970a3ff435d36ecbf34279c52258280df3d1dcd0fe"
     end
     on_intel do
-      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.0/hitoiki_v1.0.0_linux_amd64.tar.gz"
-      sha256 "befd477c4bc403038288558bae8f5b86cb22dd9841df356e4ef62fa003d8a86e"
+      url "https://github.com/sho-hata/hitoiki/releases/download/v1.0.1/hitoiki_v1.0.1_linux_amd64.tar.gz"
+      sha256 "3d8cbdbed75200da01cc0dd3169886ec3095f4d921b8a1169825abda48d80883"
     end
   end
 
